@@ -1,0 +1,17 @@
+{
+  "name": "GTA 6 Beute-Atlas",
+  "short_name": "Beute-Atlas",
+  "description": "Inoffizieller GTA-6-Atlas: Unique-Waffen, Safes, Banken, Juweliere, Gang-Verstecke, Sammelkarten, Codes und Kapitel-Checklisten – offline nutzbar.",
+  "lang": "de",
+  "start_url": "./#karte",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120d24",
+  "theme_color": "#120d24",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
